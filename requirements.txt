@@ -1,0 +1,2 @@
+python-telegram-bot>=22.0,<23.0
+Pillow>=11.0
